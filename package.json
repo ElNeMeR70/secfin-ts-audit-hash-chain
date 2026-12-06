@@ -1,0 +1,9 @@
+{
+  "name": "@elnemer/secfin-ts-audit-hash-chain",
+  "version": "1.0.0",
+  "description": "Immutable append-only hash-chain log verifier linking each entry to `prevHash`.",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
